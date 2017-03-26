@@ -1,1 +1,1 @@
-&copy; loonypl 2016
+&copy; loonypl 2017 - ∞
