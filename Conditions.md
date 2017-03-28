@@ -1,7 +1,7 @@
 # Conditions and their usage
 
 Every condition should be written to `.jrvs` script file.
-conditions can change their form/pattern.
+Conditions can change their form/pattern.
 
 ### - If
 * **Executor:** `amao.proj.jrvs.script.scripter.script.temp.ScriptRunner.class`
