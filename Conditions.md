@@ -4,7 +4,7 @@ Every condition should be written to `.jrvs` script file.
 Conditions can change their form/pattern.
 
 ### - If
-* **Executor:** `amao.proj.jrvs.script.scripter.script.temp.ScriptRunner.class`
+* **Executor:** `amao.proj.jrvs.script.scripter.script.runner.ScriptRunner.class`
 * **Pattern:** `if ['<arg-1>' '<arg-2>'] [<effects (splitted by ','>]`
 * **Description:** When <arg-1> equals <arg-2> Jrvs runs given effects.
 * **Example:** `if ['test' 'test'] [console 'arg-1 equals arg-2']`
