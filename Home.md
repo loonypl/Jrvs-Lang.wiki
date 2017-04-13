@@ -1,4 +1,8 @@
 # Jrvs Script
 **Welcome to Jrvs Script wiki page**
 
-You can find here (for now): informations about effects and their usage.
+You can find here informations about:
+* variables
+* conditions
+* effects
+* expressions
