@@ -64,6 +64,6 @@ There will be more expressions in the future.
 * **Executor:** `amao.proj.jrvs.script.scripter.script.responders.exprs.folder.FoldersOf.class`
 * **Pattern:** `get folders of.[%%]`
 * **Description:** Returns file names from given directory.
-* **Example:** `console '%get folders of .D:/IdeaProjects/.%'` (!)
+* **Example:** `console '%get folders of "D:/IdeaProjects/"%'` (!)
 * **Example description:** Writes file names from given directory on console.
-* (!) `.` means `'` - Jrvs will replace it automatically.
+* (!) `"` means `'` - Jrvs will replace it automatically.
