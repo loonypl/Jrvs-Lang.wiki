@@ -52,7 +52,7 @@ There will be more effects in the future.
 * **Description:** Executes command (effect) after a given time (in seconds).
 * **Example:** `wait and execute '5' 'console .test.'` (!)
 * **Example description:** Deletes folder `Jrvs Script` from `D:` disk.
-* (!) `.` means `'` - Jrvs will replace it automatically.
+* (!) `"` means `'` - Jrvs will replace it automatically.
 
 ### - Exit program
 * **Executor:** `amao.krzysek.lang.jrvs.collections.executors.effects.program.Exit.class`
@@ -65,5 +65,6 @@ There will be more effects in the future.
 * **Executor:** `amao.krzysek.lang.jrvs.collections.executors.effects.universal.Repeat.class`
 * **Pattern:** `repeat.[%% %%]`
 * **Description:** Repeats effects (splitted by ', ') 'x' times.
-* **Example:** `repeat '10' 'console "test", console "test 2"'`
+* **Example:** `repeat '10' 'console "test", console "test 2"'` (!)
 * **Example description:** Sends 'test' and 'test 2' messages 10 times to console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
