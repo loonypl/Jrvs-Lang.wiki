@@ -99,3 +99,107 @@ There will be more expressions in the future.
 * **Example:** `console '%count in string "ala have cat" "a"%'` (!)
 * **Example description:** Writes '4' on console.
 * (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Amount of letters in string
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.string.CountAll.class`
+* **Pattern:** `amount of letters in string.[%%]`
+* **Description:** Returns amount of chars in given string.
+* **Example:** `console '%amount of letters in string "test"%'` (!)
+* **Example description:** Writes '4' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Get random letter
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.string.RandomLetter.class`
+* **Pattern:** `get random letter.`
+* **Description:** Returns random letter from (EN) alphabet.
+* **Example:** `console '%get random letter%'` (!)
+* **Example description:** Writes 'z' (for ex.) on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Get random integer between
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.RandomBetween.class`
+* **Pattern:** `get random integer between.[%% %%]`
+* **Description:** Returns random integer from between given bounds.
+* **Example:** `console '%get random integer between "10" "50"%'` (!)
+* **Example description:** Writes '41' (for ex.) on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Get random integer
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.Random.class`
+* **Pattern:** `get random integer.`
+* **Description:** Returns random integer.
+* **Example:** `console '%get random integer%'` (!)
+* **Example description:** Writes '666' (for ex.) on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Get random double
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.familiar.DoubleRandom.class`
+* **Pattern:** `get random double.`
+* **Description:** Returns random double.
+* **Example:** `console '%get random double%'` (!)
+* **Example description:** Writes '666.666' (for ex.) on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Plus integer
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.Plus.class`
+* **Pattern:** `plus integer.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%plus integer "1" "1"%'` (!)
+* **Example description:** Writes '2' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Minus integer
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.Minus.class`
+* **Pattern:** `minus integer.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%minus integer "1" "1"%'` (!)
+* **Example description:** Writes '0' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Multiply integer
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.Multiply.class`
+* **Pattern:** `multiply integer.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%multiply integer "1" "1"%'` (!)
+* **Example description:** Writes '1' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Divide integer
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.Divide.class`
+* **Pattern:** `divide integer.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%divide integer "1" "1"%'` (!)
+* **Example description:** Writes '1' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Plus double
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.familiar.DoublePlus.class`
+* **Pattern:** `plus double.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%plus double "1.0" "1.5"%'` (!)
+* **Example description:** Writes '2.5' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Minus double
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.familiar.DoubleMinus.class`
+* **Pattern:** `minus double.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%minus double "1.0" "1.5"%'` (!)
+* **Example description:** Writes '-0.5' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Multiply double
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.familiar.DoubleMultiply.class`
+* **Pattern:** `multiply double.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%multiply double "1.0" "1.5"%'` (!)
+* **Example description:** Writes '1.5' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
+
+### - Divide double
+* **Executor:** `amao.krzysek.lang.jrvs.collections.executors.expressions.integer.familiar.DoubleDivide.class`
+* **Pattern:** `divide double.[%% %%]`
+* **Description:** Returns result.
+* **Example:** `console '%divide double "2.0" "1.0"%'` (!)
+* **Example description:** Writes '2.0' on console.
+* (!) `"` means `'` - Jrvs will replace it automatically.
